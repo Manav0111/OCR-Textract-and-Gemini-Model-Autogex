@@ -1,0 +1,1034 @@
+//  {
+//     "id": "autogex_gmail_19edf41e8d20a299_ocr-neuf-llp.pdf",
+//     "messageId": "19edf41e8d20a299",
+//     "subject": "Testing using gemini-2.5 Flash Model",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "ocr-neuf-llp.pdf",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19edf41e8d20a299/ocr-neuf-llp.pdf",
+//     "status": "ocr_complete",
+//     "createdOn": 1781862083,
+//     "fileType": "pdf",
+//     "received": "19 Jun 2026 · 03:11 PM",
+//     "ocrResult": {
+//       "fields": {
+//         "Company Name": "NEUF HOSPITALITY LLP",
+//         "Annotation (top right)": "(32)",
+//         "INVOICE NUMBER": "011",
+//         "INVOICE DATE": "24-02-26",
+//         "BILL TO - Company Name": "GREAT SANDS CONSULTING PRIVATE LIMITED",
+//         "BILL TO - Address Line 1": "70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru",
+//         "BILL TO - Address Line 2": "(Bangalore) Urban, Karnataka, 560022",
+//         "BILL TO - GST NO.-": "29AAECG5355M1Z3",
+//         "BILL TO - PAN NO-": "AAECG5355M",
+//         "PLACE OF SUPPLY - Company Name": "GREAT SANDS CONSULTING PRIVATE LIMITED",
+//         "PLACE OF SUPPLY - Address Line 1": "70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru",
+//         "PLACE OF SUPPLY - Address Line 2": "(Bangalore) Urban, Karnataka, 560022",
+//         "PLACE OF SUPPLY - GST NO.-": "29AAECG5355M1Z3",
+//         "PLACE OF SUPPLY - PAN NO-": "AAECG5355M",
+//         "Authorized signatory": "",
+//         "(seal & signature)": "",
+//         "Vendor Address": "Sy, No: 213, Plot No : 42 & 43, Bhanu Enclave, Near Kendriya Vidyalayam Bolarum, Yapral, Alwal, Hyderabad, Rangareddy Dist, Telangana -500087 India.",
+//         "PAN:": "AAQFN7445Q",
+//         "GST NO :": "36AAQFN7445Q1Z8"
+//       },
+//       "tables": [
+//         [
+//           [
+//             "SERVICE DESCRIPTION",
+//             "Amount"
+//           ],
+//           [
+//             "Reimbursement of market development services for the month of Dec-25 (KOLIBA) & (THE BAR PROJECT)",
+//             "42372.00"
+//           ],
+//           [
+//             "IGST @ 18%",
+//             "7628"
+//           ],
+//           [
+//             "TOTAL",
+//             "50000.00"
+//           ],
+//           [
+//             "Amount(in words):",
+//             "FIFTY THOUSAND ONLY"
+//           ]
+//         ]
+//       ]
+//     }
+//   },
+//   {
+//     "id": "autogex_gmail_19edf41e8d20a299_ocrbill1.jpeg",
+//     "messageId": "19edf41e8d20a299",
+//     "subject": "Testing using gemini-2.5 Flash Model",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "ocrbill1.jpeg",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19edf41e8d20a299/ocrbill1.jpeg",
+//     "status": "ocr_complete",
+//     "createdOn": 1781862083,
+//     "fileType": "image",
+//     "received": "19 Jun 2026 · 03:11 PM",
+//     "ocrResult": {
+//       "fields": {
+//         "CASH BILL": "CASH BILL",
+//         "SRI SONA ELECTRONICS ELECTRICALS & HARDWARES": "SRI SONA ELECTRONICS ELECTRICALS & HARDWARES",
+//         "GSTIN": "33FBZF59857E1ZV",
+//         "All kinds of Electronics, Electricals & Hardwares Goods Dealers in: White Cement, Asian Paints, Finolex, Sintex Tank Supreme, Orbit Cables, Anchor Switches, Sanitary Wires etc.": "All kinds of Electronics, Electricals & Hardwares Goods Dealers in: White Cement, Asian Paints, Finolex, Sintex Tank Supreme, Orbit Cables, Anchor Switches, Sanitary Wires etc.",
+//         "No. 104, P.V.V. Road, Old Pallavaram (Opp IOB Bank) Chennai": "No. 104, P.V.V. Road, Old Pallavaram (Opp IOB Bank) Chennai",
+//         "G pay: 95660 10746 / 95660 10728": "95660 10746 / 95660 10728",
+//         "Bill No.": "1",
+//         "Date": "6/5/74",
+//         "No Grantee / No Return": "No Grantee / No Return",
+//         "asianpaints": "asianpaints",
+//         "FinOlex PIPES": "FinOlex PIPES",
+//         "ORBIT": "ORBIT",
+//         "TOTAL": "960",
+//         "Bargavs": "Bargavs"
+//       },
+//       "tables": [
+//         [
+//           [
+//             "S.No.",
+//             "Particulars",
+//             "Qty",
+//             "Amount"
+//           ],
+//           [
+//             "1",
+//             "1'S",
+//             "1",
+//             "65"
+//           ],
+//           [
+//             "2",
+//             "20A",
+//             "2",
+//             "250"
+//           ],
+//           [
+//             "3",
+//             "20A",
+//             "2",
+//             "270"
+//           ],
+//           [
+//             "4",
+//             "6m B",
+//             "1",
+//             "120"
+//           ],
+//           [
+//             "5",
+//             "1'S 26m paints",
+//             "4m",
+//             "180"
+//           ],
+//           [
+//             "",
+//             "OR",
+//             "1",
+//             "940"
+//           ],
+//           [
+//             "",
+//             "Finolex",
+//             "1",
+//             "10"
+//           ],
+//           [
+//             "",
+//             "Csc",
+//             "2",
+//             "10"
+//           ]
+//         ]
+//       ]
+//     }
+//   },
+//   {
+//     "id": "autogex_gmail_19edf3ae1753abaf_ocr-neuf-llp.pdf",
+//     "messageId": "19edf3ae1753abaf",
+//     "subject": "Testing using gemini-1.5-flash Model",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "ocr-neuf-llp.pdf",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19edf3ae1753abaf/ocr-neuf-llp.pdf",
+//     "status": "ocr_complete",
+//     "createdOn": 1781861623,
+//     "fileType": "pdf",
+//     "received": "19 Jun 2026 · 03:03 PM",
+//     "ocrResult": {
+//       "fields": {
+//         "Vendor Name": "NEUF HOSPITALITY LLP",
+//         "Vendor Address": "Sy, No: 213, Plot No : 42 & 43, Bhanu Enclave, Near Kendriya Vidyalayam Bolarum, Yapral, Alwal, Hyderabad, Rangareddy Dist, Telangana -500087 India.",
+//         "Vendor PAN": "AAQFN7445Q",
+//         "Vendor GST NO": "36AAQFN7445Q1Z8",
+//         "BILL TO - Company Name": "GREAT SANDS CONSULTING PRIVATE LIMITED",
+//         "BILL TO - Address Line 1": "70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru",
+//         "BILL TO - Address Line 2": "(Bangalore) Urban, Karnataka, 560022",
+//         "BILL TO - GST NO.-": "29AAECG5355M1Z3",
+//         "BILL TO - PAN NO-": "AAECG5355M",
+//         "PLACE OF SUPPLY - Company Name": "GREAT SANDS CONSULTING PRIVATE LIMITED",
+//         "PLACE OF SUPPLY - Address Line 1": "70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru",
+//         "PLACE OF SUPPLY - Address Line 2": "(Bangalore) Urban, Karnataka, 560022",
+//         "PLACE OF SUPPLY - GST NO.-": "29AAECG5355M1Z3",
+//         "PLACE OF SUPPLY - PAN NO-": "AAECG5355M",
+//         "INVOICE NUMBER": "011",
+//         "INVOICE DATE": "24-02-26",
+//         "Amount(in words)": "FIFTY THOUSAND ONLY"
+//       },
+//       "tables": [
+//         [
+//           [
+//             "SERVICE DESCRIPTION",
+//             "Amount"
+//           ],
+//           [
+//             "Reimbursement of market development services for the month of Dec-25 (KOLIBA) & (THE BAR PROJECT)",
+//             "42372.00"
+//           ],
+//           [
+//             "IGST @ 18%",
+//             "7628"
+//           ],
+//           [
+//             "TOTAL",
+//             "50000.00"
+//           ]
+//         ]
+//       ]
+//     }
+//   },
+//   {
+//     "id": "autogex_gmail_19edf3ae1753abaf_DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "messageId": "19edf3ae1753abaf",
+//     "subject": "Testing using gemini-1.5-flash Model",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19edf3ae1753abaf/DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "status": "ocr_complete",
+//     "createdOn": 1781861623,
+//     "fileType": "pdf",
+//     "received": "19 Jun 2026 · 03:03 PM",
+//     "ocrResult": {
+//       "fields": {
+//         "D.A. ENGINEERING WORK": "",
+//         "No.19, Bajanai Koil 3rd Cross Street, Mettu Sekkadu, Kamaraj Nagar, Avadi, Chennai - 600071. Phone": "9841275473, 9841815079",
+//         "E-mail": "d.a.engineeringwork1979@gmail.com",
+//         "No.": "018",
+//         "Bill": "",
+//         "Date": "15/5/26...",
+//         "To": "Ons Global Vadapalans.",
+//         "order No........": "",
+//         "Date..": "",
+//         "Goods Despatched by.": "",
+//         "Trough.": "",
+//         "Way Bill No & Date.": "",
+//         "E& Ο.Ε": "",
+//         "SECOND SALES": "",
+//         "SUBJECT TO CHENNAI JURISDICTION": "",
+//         "TOTAL": "5500",
+//         "Rupees": "fine, thans and five hundred only we",
+//         "Received the above material in good condition": "",
+//         "For D.A. ENGINEERING WORKS": "",
+//         "DATE": "",
+//         "Customer Stamp & Signature": "",
+//         "SERVICES": "FOR ALL COOLING SYSTEMS, INCLUDING AIR CONDITIONERS, REFRIGERATORS, AIR COOLERS COLD ROOMS & OTHERS ADVANCED PLANTS & MACHINERY"
+//       },
+//       "tables": [
+//         [
+//           [
+//             "S.No",
+//             "PRODUCT DESCRIPTION",
+//             "QTY",
+//             "RATE",
+//             "AMOUNT"
+//           ],
+//           [
+//             "1.",
+//             "Na Leak tont, welding work, vaccum drayer copilary lube replace Gal Chaging work",
+//             "۱",
+//             "5500",
+//             "5500"
+//           ]
+//         ]
+//       ]
+//     }
+//   },
+//   {
+//     "id": "autogex_gmail_19edf38a4490433f_DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "messageId": "19edf38a4490433f",
+//     "subject": "Testing using gemini-1.5-flash Model",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19edf38a4490433f/DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "status": "ocr_failed",
+//     "createdOn": 1781861476,
+//     "fileType": "pdf",
+//     "received": "19 Jun 2026 · 03:01 PM"
+//   },
+//   {
+//     "id": "autogex_gmail_19edf38a4490433f_ocr-neuf-llp.pdf",
+//     "messageId": "19edf38a4490433f",
+//     "subject": "Testing using gemini-1.5-flash Model",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "ocr-neuf-llp.pdf",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19edf38a4490433f/ocr-neuf-llp.pdf",
+//     "status": "ocr_failed",
+//     "createdOn": 1781861476,
+//     "fileType": "pdf",
+//     "received": "19 Jun 2026 · 03:01 PM"
+//   },
+//   {
+//     "id": "autogex_gmail_19eb13020eb9044c_DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "messageId": "19eb13020eb9044c",
+//     "subject": "Testing",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19eb13020eb9044c/DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "status": "ocr_complete",
+//     "createdOn": 1781089168,
+//     "fileType": "pdf",
+//     "received": "10 Jun 2026 · 04:29 PM",
+//     "ocrResult": {
+//       "fields": {
+//         "order No": "",
+//         "Rupees": "five thousand five hundred Only",
+//         "Customer Stamp & Signature": "",
+//         "Date": "",
+//         "To": "Gs Gobal vadapalars",
+//         "E-mail :": "d.a.engineeringwork1979@gmail.com",
+//         "SERVICES :": "FOR ALL COOLING SYSTEMS, INCLUDING AIR CONDITIONERS,",
+//         "No.": "018",
+//         "Goods Despatched by": "",
+//         "Phone :": "9841275473, 9841815079",
+//         "For D.A. ENGINEERING WORKS": "D.A. DATE. MORK ENGINE Till",
+//         "S.No": "1.",
+//         "Way Bill No & Date": "",
+//         "Trough": "",
+//         "QTY": "1",
+//         "Chennai": "600 071.",
+//         "SECOND SALES": "",
+//         "RATE": "5500",
+//         "PRODUCT DESCRIPTION": "Hashizaki preezer Na Leak test, welding work,vaceum drager capilay lube replace Gas Chaging work",
+//         "AMOUNT": "5500",
+//         "TOTAL": "5500",
+//         "E& O.E": "",
+//         "&": "OTHERS ADVANCED"
+//       },
+//       "tables": [
+//         [
+//           [
+//             "S.No",
+//             "PRODUCT DESCRIPTION",
+//             "QTY",
+//             "RATE",
+//             "AMOUNT"
+//           ],
+//           [
+//             "",
+//             "Hashizaki preezer",
+//             "",
+//             "",
+//             ""
+//           ],
+//           [
+//             "1.",
+//             "Na Leak test, welding work,vaceum drager capilay lube replace Gas Chaging work E& O.E",
+//             "1",
+//             "5500",
+//             "5500"
+//           ],
+//           [
+//             "",
+//             "SECOND SALES SUBJECT TO CHENNAI JURISDICTION TOTAL",
+//             "",
+//             "",
+//             "5500"
+//           ]
+//         ]
+//       ]
+//     }
+//   },
+//   {
+//     "id": "autogex_gmail_19e5f1174e43c734_ocr-neuf-llp.pdf",
+//     "messageId": "19e5f1174e43c734",
+//     "subject": "Bill for NEUF HOSPITALITY LLP",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "ocr-neuf-llp.pdf",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19e5f1174e43c734/ocr-neuf-llp.pdf",
+//     "status": "ocr_complete",
+//     "createdOn": 1779711427,
+//     "fileType": "pdf",
+//     "received": "25 May 2026 · 05:47 PM",
+//     "ocrResult": {
+//       "fields": {
+//         "GST NO. -": "",
+//         "GST NO.": "29AAECG5355M1Z3",
+//         "Amount": "42372.00",
+//         "Sy, No :": "213,",
+//         "GST NO :": "36AAQFN7445Q1Z8",
+//         "Amount(in words):": "FIFTY THOUSAND ONLY",
+//         "PAN NO -": "AAECG5355M",
+//         "Plot No :": "42 & 43, Bhanu Enclave, Near Kendriya Vidyalayam Bolarum,",
+//         "SERVICE DESCRIPTION": "Reimbursement of market development services for the month of Dec-25 ( KOLIBA) & (THE BAR PROJECT )",
+//         "INVOICE NUMBER :": "011",
+//         "INVOICE DATE:": "24-02-26",
+//         "Authorized signatory ( seal & signature )": "NEUF Hospitall",
+//         "IGST @ 18%": "7628",
+//         "BILL TO": "GREAT SANDS CONSULTING PRIVATE LIMITED 70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru (Bangalore) Urban, Karnataka, 560022 29AAECG5355M1Z3",
+//         "TOTAL": "50000.00",
+//         "Telangana": "-500087",
+//         "GREAT SANDS CONSULTING PRIVATE": "70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru (Bangalore) Urban, Karnataka, 560022"
+//       },
+//       "tables": [
+//         [
+//           [
+//             "BILL TO",
+//             "PLACE OF SUPPLY"
+//           ],
+//           [
+//             "GREAT SANDS CONSULTING PRIVATE LIMITED",
+//             "GREAT SANDS CONSULTING PRIVATE LIMITED"
+//           ],
+//           [
+//             "70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru (Bangalore) Urban, Karnataka, 560022",
+//             "70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru (Bangalore) Urban, Karnataka, 560022"
+//           ],
+//           [
+//             "GST NO. - 29AAECG5355M1Z3",
+//             "GST NO. - 29AAECG5355M1Z3"
+//           ],
+//           [
+//             "PAN NO - AAECG5355M",
+//             "PAN NO - AAECG5355M"
+//           ],
+//           [
+//             "",
+//             "INVOICE NUMBER : 011"
+//           ],
+//           [
+//             "",
+//             "INVOICE DATE: 24-02-26"
+//           ]
+//         ],
+//         [
+//           [
+//             "SERVICE DESCRIPTION",
+//             "Amount"
+//           ],
+//           [
+//             "Reimbursement of market development services for the month of Dec-25 ( KOLIBA) & (THE BAR PROJECT )",
+//             "42372.00"
+//           ],
+//           [
+//             "IGST @ 18%",
+//             "7628"
+//           ],
+//           [
+//             "TOTAL",
+//             "50000.00"
+//           ],
+//           [
+//             "Amount(in words):",
+//             "FIFTY THOUSAND ONLY"
+//           ]
+//         ]
+//       ]
+//     }
+//   },
+//   {
+//     "id": "autogex_gmail_19e5f0ad0aa93fca_DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "messageId": "19e5f0ad0aa93fca",
+//     "subject": "OCR Testing",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19e5f0ad0aa93fca/DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "status": "ocr_complete",
+//     "createdOn": 1779710991,
+//     "fileType": "pdf",
+//     "received": "25 May 2026 · 05:39 PM",
+//     "ocrResult": {
+//       "fields": {
+//         "order No": "",
+//         "Rupees": "five thousand five hundred Only",
+//         "Customer Stamp & Signature": "",
+//         "Date": "",
+//         "To": "Gs Gobal vadapalars",
+//         "E-mail :": "d.a.engineeringwork1979@gmail.com",
+//         "SERVICES :": "FOR ALL COOLING SYSTEMS, INCLUDING AIR CONDITIONERS,",
+//         "No.": "018",
+//         "Goods Despatched by": "",
+//         "Phone :": "9841275473, 9841815079",
+//         "For D.A. ENGINEERING WORKS": "D.A. DATE. MORK ENGINE Till",
+//         "S.No": "1.",
+//         "Way Bill No & Date": "",
+//         "Trough": "",
+//         "QTY": "1",
+//         "Chennai": "600 071.",
+//         "SECOND SALES": "",
+//         "RATE": "5500",
+//         "PRODUCT DESCRIPTION": "Hashizaki preezer Na Leak test, welding work,vaceum drager capilay lube replace Gas Chaging work",
+//         "AMOUNT": "5500",
+//         "TOTAL": "5500",
+//         "E& O.E": "",
+//         "&": "OTHERS ADVANCED"
+//       },
+//       "tables": [
+//         [
+//           [
+//             "S.No",
+//             "PRODUCT DESCRIPTION",
+//             "QTY",
+//             "RATE",
+//             "AMOUNT"
+//           ],
+//           [
+//             "",
+//             "Hashizaki preezer",
+//             "",
+//             "",
+//             ""
+//           ],
+//           [
+//             "1.",
+//             "Na Leak test, welding work,vaceum drager capilay lube replace Gas Chaging work E& O.E",
+//             "1",
+//             "5500",
+//             "5500"
+//           ],
+//           [
+//             "",
+//             "SECOND SALES SUBJECT TO CHENNAI JURISDICTION TOTAL",
+//             "",
+//             "",
+//             "5500"
+//           ]
+//         ]
+//       ]
+//     }
+//   },
+//   {
+//     "id": "autogex_gmail_19e5f0a5580f13dc_ocr-neuf-llp.pdf",
+//     "messageId": "19e5f0a5580f13dc",
+//     "subject": "Bill For NEUF HOSPITALITY LLP",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "ocr-neuf-llp.pdf",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19e5f0a5580f13dc/ocr-neuf-llp.pdf",
+//     "status": "ocr_complete",
+//     "createdOn": 1779710959,
+//     "fileType": "pdf",
+//     "received": "25 May 2026 · 05:39 PM",
+//     "ocrResult": {
+//       "fields": {
+//         "GST NO. -": "",
+//         "GST NO.": "29AAECG5355M1Z3",
+//         "Amount": "42372.00",
+//         "Sy, No :": "213,",
+//         "GST NO :": "36AAQFN7445Q1Z8",
+//         "Amount(in words):": "FIFTY THOUSAND ONLY",
+//         "PAN NO -": "AAECG5355M",
+//         "Plot No :": "42 & 43, Bhanu Enclave, Near Kendriya Vidyalayam Bolarum,",
+//         "SERVICE DESCRIPTION": "Reimbursement of market development services for the month of Dec-25 ( KOLIBA) & (THE BAR PROJECT )",
+//         "INVOICE NUMBER :": "011",
+//         "INVOICE DATE:": "24-02-26",
+//         "Authorized signatory ( seal & signature )": "NEUF Hospitall",
+//         "IGST @ 18%": "7628",
+//         "BILL TO": "GREAT SANDS CONSULTING PRIVATE LIMITED 70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru (Bangalore) Urban, Karnataka, 560022 29AAECG5355M1Z3",
+//         "TOTAL": "50000.00",
+//         "Telangana": "-500087",
+//         "GREAT SANDS CONSULTING PRIVATE": "70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru (Bangalore) Urban, Karnataka, 560022"
+//       },
+//       "tables": [
+//         [
+//           [
+//             "BILL TO",
+//             "PLACE OF SUPPLY"
+//           ],
+//           [
+//             "GREAT SANDS CONSULTING PRIVATE LIMITED",
+//             "GREAT SANDS CONSULTING PRIVATE LIMITED"
+//           ],
+//           [
+//             "70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru (Bangalore) Urban, Karnataka, 560022",
+//             "70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru (Bangalore) Urban, Karnataka, 560022"
+//           ],
+//           [
+//             "GST NO. - 29AAECG5355M1Z3",
+//             "GST NO. - 29AAECG5355M1Z3"
+//           ],
+//           [
+//             "PAN NO - AAECG5355M",
+//             "PAN NO - AAECG5355M"
+//           ],
+//           [
+//             "",
+//             "INVOICE NUMBER : 011"
+//           ],
+//           [
+//             "",
+//             "INVOICE DATE: 24-02-26"
+//           ]
+//         ],
+//         [
+//           [
+//             "SERVICE DESCRIPTION",
+//             "Amount"
+//           ],
+//           [
+//             "Reimbursement of market development services for the month of Dec-25 ( KOLIBA) & (THE BAR PROJECT )",
+//             "42372.00"
+//           ],
+//           [
+//             "IGST @ 18%",
+//             "7628"
+//           ],
+//           [
+//             "TOTAL",
+//             "50000.00"
+//           ],
+//           [
+//             "Amount(in words):",
+//             "FIFTY THOUSAND ONLY"
+//           ]
+//         ]
+//       ]
+//     }
+//   },
+//   {
+//     "id": "autogex_gmail_19e5e94a80b6b152_ocrbill5.jpeg",
+//     "messageId": "19e5e94a80b6b152",
+//     "subject": "OCR 5-6",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "ocrbill5.jpeg",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19e5e94a80b6b152/ocrbill5.jpeg",
+//     "status": "ocr_complete",
+//     "createdOn": 1779703247,
+//     "fileType": "image",
+//     "received": "25 May 2026 · 03:30 PM",
+//     "ocrResult": {
+//       "fields": {
+//         "OUTPUT IGST": "",
+//         "Rate": "93.22",
+//         "Code:": "33",
+//         "HSN/SAC": "85364900",
+//         "Tax Amount (in words)": "INR Sixteen and Seventy Eight paise Only",
+//         "Total Tax Amount": "16.78",
+//         "E-Mail": "contactus@mercyectronics.",
+//         "State": ":Tamil Nadu",
+//         "Code": "33",
+//         "Buyer": "Not Applicable",
+//         "for MERCY ELECTRONICS": "",
+//         "Amount Chargeable (in words)": "INR One Hundred Ten Only",
+//         ": Date": "16-5-2026",
+//         "Declaration": "GOODS ONCE SOLD CANNOT BE TAKEN BACK,NO CASH REFUND,NO EXCHANGE IF DAMAGE ON WARRENTY OR GUARANTEE GOODS WILL NOT BE EXCHANGED \"SUBJECT TO CHENNAI ARISDICTION ONLY Y*WARRANTY MUST * CLAIMED FROM MANUFACTURER ONLY\"",
+//         "State Name:": "Tamil Nadu,",
+//         "GSTIN/UIN:": "33AGJPKD012D1Z9",
+//         "Total": "1 ₹ 110.00",
+//         "ROUND OFF": "",
+//         "Quantity": "1 nos",
+//         "SGST/UTGST Rate Amount": "9% 8.39",
+//         "$ 1": "1",
+//         "GST Rate": "18%",
+//         "Taxable Value": "93.22",
+//         "CGST Rate Amount": "9%",
+//         "per": "nos",
+//         "Amount": "93.22",
+//         "OUTPUT SGST": "8.39",
+//         "Cheque": "110.00",
+//         "For Customer Feedback and Complaints": "contactua@mercyactronics.",
+//         "nos": "",
+//         "OUTPUT CGST": "8.39",
+//         "Invoice No. :": "TAM-10654/26-27",
+//         "I": "893879118 4",
+//         "Authorised Signatory": "",
+//         "Description of Goods": "Swi. Limit Knob Small Red"
+//       },
+//       "tables": [
+//         [
+//           [
+//             "$ 1",
+//             "Description of Goods",
+//             "",
+//             "HSN/SAC",
+//             "GST Rate",
+//             "Quantity",
+//             "Rate (Incl. of Tax)",
+//             "Rate (Incl Tax)",
+//             "Rate",
+//             "per",
+//             "Amount"
+//           ],
+//           [
+//             "1",
+//             "Swi. Limit Knob Small Red",
+//             "",
+//             "85364900",
+//             "18%",
+//             "1 nos",
+//             "110.00",
+//             "110.00",
+//             "93.22",
+//             "nos",
+//             "93.22"
+//           ],
+//           [
+//             "",
+//             "OUTPUT CGST",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "8.39"
+//           ],
+//           [
+//             "",
+//             "OUTPUT SGST",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "8.39"
+//           ],
+//           [
+//             "",
+//             "OUTPUT IGST",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             ""
+//           ],
+//           [
+//             "",
+//             "ROUND OFF",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             ""
+//           ],
+//           [
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             ""
+//           ],
+//           [
+//             "",
+//             "Total",
+//             "",
+//             "",
+//             "",
+//             "1 nos",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "₹ 110.00"
+//           ]
+//         ],
+//         [
+//           [
+//             "HSN/SAC",
+//             "Taxable",
+//             "",
+//             "CGST",
+//             "",
+//             "SGST/UTGST",
+//             "Total"
+//           ],
+//           [
+//             "",
+//             "Value",
+//             "Rate",
+//             "Amount",
+//             "Rate",
+//             "Amount",
+//             "Tax Amount"
+//           ],
+//           [
+//             "85364900",
+//             "93.22",
+//             "9%",
+//             "8.39",
+//             "9%",
+//             "8.39",
+//             "16.78"
+//           ],
+//           [
+//             "Total",
+//             "93.22",
+//             "",
+//             "8.39",
+//             "",
+//             "8.39",
+//             "16.78"
+//           ]
+//         ]
+//       ]
+//     }
+//   },
+//   {
+//     "id": "autogex_gmail_19e5e94a80b6b152_ocrbill6.jpeg",
+//     "messageId": "19e5e94a80b6b152",
+//     "subject": "OCR 5-6",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "ocrbill6.jpeg",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19e5e94a80b6b152/ocrbill6.jpeg",
+//     "status": "ocr_complete",
+//     "createdOn": 1779703247,
+//     "fileType": "image",
+//     "received": "25 May 2026 · 03:30 PM",
+//     "ocrResult": {
+//       "fields": {
+//         "No.": "OMR",
+//         "Date": "18/05/26",
+//         "Stockists in :": "All Kinds of Electricals Goods (Wholesale & Retail) #50, Ellaiamman Koil Street, Vannanthurai, Adyar, Chennai - 20.",
+//         "Cell :": "98410 32538"
+//       },
+//       "tables": []
+//     }
+//   },
+//   {
+//     "id": "autogex_gmail_19e5e940e93839cf_ocrbill3.jpeg",
+//     "messageId": "19e5e940e93839cf",
+//     "subject": "OCR 2-3",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "ocrbill3.jpeg",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19e5e940e93839cf/ocrbill3.jpeg",
+//     "status": "ocr_complete",
+//     "createdOn": 1779703209,
+//     "fileType": "image",
+//     "received": "25 May 2026 · 03:30 PM",
+//     "ocrResult": {
+//       "fields": {
+//         "MEMO": "",
+//         "Cell :": "9092584509",
+//         "Date:": "16/5/26",
+//         "2ml 75m — =": ".640",
+//         "1m C/F Road-": "= 45",
+//         "CLDITIT": "6379956848"
+//       },
+//       "tables": []
+//     }
+//   },
+//   {
+//     "id": "autogex_gmail_19e5e940e93839cf_ocrbill2.jpeg",
+//     "messageId": "19e5e940e93839cf",
+//     "subject": "OCR 2-3",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "ocrbill2.jpeg",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19e5e940e93839cf/ocrbill2.jpeg",
+//     "status": "ocr_complete",
+//     "createdOn": 1779703209,
+//     "fileType": "image",
+//     "received": "25 May 2026 · 03:30 PM",
+//     "ocrResult": {
+//       "fields": {
+//         "Authorised Signatory": "St.",
+//         "Invoice No:": "TC/03.",
+//         "GSTIN": "36ABVFM6079M1Z6",
+//         "IFSC CODE:": "HDFC0001021",
+//         "Amount in Words": "(Two Lakhs Thirty Six Thousand Only)",
+//         "Contact No:": "9951000049",
+//         "Particulars": "Reimbersement of market development services for FOR THE MONTH OF DEC- 2025",
+//         "GSTIN .": "MABVFM6079M126",
+//         "GST NO.": "29AAECG5355M1Z3",
+//         "Bank Name:": "HDFC Bank,",
+//         "Total Amount": "2,36,000",
+//         "Event Name:": "",
+//         "S.No": "1",
+//         "Taxable": "200000",
+//         "email:": "babyloncityhyd25@gmail.com",
+//         "Date:": "01/02/2026",
+//         "HSN": "998599",
+//         "A/C": "No.99999987773301,",
+//         "Phone:": "",
+//         "Tax % Rate Amount": "18% 36000",
+//         "Receiver Details": "GREAT SANDS CONSUL PRIVATE LIMITED 70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru (Bangalore) Urban, Karnataka, 560022",
+//         "Telangans": "500032",
+//         "5y No.": "",
+//         "# $ No.": "148/24/1, 148/2/K/L",
+//         "+51": "9951000049",
+//         "for": "Maalolan Hospitality and Events LLP\"",
+//         "Beside": "Sumadhura acropolo, 148/2A/1, 148/2/(/1, Nanakramguda, Gachibowli, Hyderabad",
+//         "1": "www.moololanhospitality.com",
+//         "A unit of": "Mantoian Hospitality and Event UP",
+//         "5. TDS Certificates": "should be issued on the name of \"Maalolan Hospitality and Events LLP\"",
+//         "I": "2,00,000 36,000 2,36,000"
+//       },
+//       "tables": [
+//         [
+//           [
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "Tax %",
+//             ""
+//           ],
+//           [
+//             "S.No",
+//             "HSN",
+//             "Particulars",
+//             "Taxable",
+//             "Rate",
+//             "Amount",
+//             "Total Amount"
+//           ],
+//           [
+//             "1",
+//             "998599",
+//             "Reimbersement of market development services for FOR THE MONTH OF DEC- 2025",
+//             "200000",
+//             "18%",
+//             "36000",
+//             "2,36,000"
+//           ],
+//           [
+//             "",
+//             "",
+//             "I",
+//             "2,00,000",
+//             "",
+//             "36,000",
+//             "2,36,000"
+//           ],
+//           [
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             "",
+//             ""
+//           ],
+//           [
+//             "",
+//             "",
+//             "Total Amount",
+//             "",
+//             "",
+//             "",
+//             "2,36,000"
+//           ]
+//         ]
+//       ]
+//     }
+//   },
+//   {
+//     "id": "autogex_gmail_19e5e608093f8c35_ocrbill1.jpeg",
+//     "messageId": "19e5e608093f8c35",
+//     "subject": "OCR Bill 1",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "ocrbill1.jpeg",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19e5e608093f8c35/ocrbill1.jpeg",
+//     "status": "ocr_complete",
+//     "createdOn": 1779699829,
+//     "fileType": "image",
+//     "received": "25 May 2026 · 02:33 PM",
+//     "ocrResult": {
+//       "G pay:": "95660 10746/95660 10728",
+//       "TOTAL": "",
+//       "GSTIN :": "33FBZPS5657E1ZV",
+//       "Date": "5/5/24 17",
+//       "Dealers in :": "White Cement, Asian Paints, Finolex, Sintex Tank Supreme, Orbit Cables, Anchor Switches, Sanitary Wires etc. 104, PV.V.V.Road, Old Pallavaram (Opp IOB Bank) Chennal",
+//       "Bill No.": "",
+//       "No Grantee / No Return": "",
+//       "- -": "Parrywars",
+//       "asianpaints": "ap"
+//     }
+//   },
+//   {
+//     "id": "autogex_gmail_19e5e5f20549122f_DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "messageId": "19e5e5f20549122f",
+//     "subject": "Doc Scanner",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19e5e5f20549122f/DocScanner_May_15,_2026_6-28_PM.pdf",
+//     "status": "ocr_complete",
+//     "createdOn": 1779699739,
+//     "fileType": "pdf",
+//     "received": "25 May 2026 · 02:32 PM",
+//     "ocrResult": {
+//       "order No": "",
+//       "Rupees": "five thousand five hundred Only",
+//       "Customer Stamp & Signature": "",
+//       "Date": "",
+//       "To": "Gs Gobal vadapalars",
+//       "E-mail :": "d.a.engineeringwork1979@gmail.com",
+//       "SERVICES :": "FOR ALL COOLING SYSTEMS, INCLUDING AIR CONDITIONERS,",
+//       "No.": "018",
+//       "Goods Despatched by": "",
+//       "Phone :": "9841275473, 9841815079",
+//       "For D.A. ENGINEERING WORKS": "D.A. DATE. MORK ENGINE Till",
+//       "S.No": "1.",
+//       "Way Bill No & Date": "",
+//       "Trough": "",
+//       "QTY": "1",
+//       "Chennai": "600 071.",
+//       "SECOND SALES": "",
+//       "RATE": "5500",
+//       "PRODUCT DESCRIPTION": "Hashizaki preezer Na Leak test, welding work,vaceum drager capilay lube replace Gas Chaging work",
+//       "AMOUNT": "5500",
+//       "TOTAL": "5500",
+//       "E& O.E": "",
+//       "&": "OTHERS ADVANCED"
+//     }
+//   },
+//   {
+//     "id": "autogex_gmail_19e5e4cd96237932_ocr-neuf-llp.pdf",
+//     "messageId": "19e5e4cd96237932",
+//     "subject": "Bill For NEUF HOSPITALITY LLP",
+//     "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+//     "fileName": "ocr-neuf-llp.pdf",
+//     "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19e5e4cd96237932/ocr-neuf-llp.pdf",
+//     "status": "ocr_complete",
+//     "createdOn": 1779698542,
+//     "fileType": "pdf",
+//     "received": "25 May 2026 · 02:12 PM",
+//     "ocrResult": {
+//       "GST NO. -": "",
+//       "GST NO.": "29AAECG5355M1Z3",
+//       "Amount": "42372.00",
+//       "Sy, No :": "213,",
+//       "GST NO :": "36AAQFN7445Q1Z8",
+//       "Amount(in words):": "FIFTY THOUSAND ONLY",
+//       "PAN NO -": "AAECG5355M",
+//       "Plot No :": "42 & 43, Bhanu Enclave, Near Kendriya Vidyalayam Bolarum,",
+//       "SERVICE DESCRIPTION": "Reimbursement of market development services for the month of Dec-25 ( KOLIBA) & (THE BAR PROJECT )",
+//       "INVOICE NUMBER :": "011",
+//       "INVOICE DATE:": "24-02-26",
+//       "Authorized signatory ( seal & signature )": "NEUF Hospitall",
+//       "IGST @ 18%": "7628",
+//       "BILL TO": "GREAT SANDS CONSULTING PRIVATE LIMITED 70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru (Bangalore) Urban, Karnataka, 560022 29AAECG5355M1Z3",
+//       "TOTAL": "50000.00",
+//       "Telangana": "-500087",
+//       "GREAT SANDS CONSULTING PRIVATE": "70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru (Bangalore) Urban, Karnataka, 560022"
+//     }
+//   }
+// ];
