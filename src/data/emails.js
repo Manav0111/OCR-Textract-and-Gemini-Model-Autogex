@@ -1,5 +1,68 @@
 export const emails = [
   {
+    "id": "autogex_gmail_19ef4115b7ff5a6a_1000170798.jpg",
+    "messageId": "19ef4115b7ff5a6a",
+    "subject": "Testing",
+    "fromEmail": "Manav Goyal <manav@1pharmacy.io>",
+    "fileName": "1000170798.jpg",
+    "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19ef4115b7ff5a6a/1000170798.jpg",
+    "status": "ocr_complete",
+    "createdOn": 1782211223,
+    "fileType": "image",
+    "received": "23 Jun 2026 · 04:10 PM",
+    "ocrType": "gemini",
+    "ocrModel": "gemini-3.1-flash-lite",
+    "ocrResult": {
+      "fields": {
+        "Entity": "GOODMINTON HOSPITALITY LLP",
+        "Reg. Office": "9-1-167/168, Sarojini Devi Road, Secunderabad - 500 003",
+        "Email": "resign@ohris.com",
+        "LLP INDENTIFICATION NUMBER": "LLIP AAQ-8164",
+        "Outlet Name": "M/S GOODMINTON HOSPITALITY LLP",
+        "Adress as per GST Regn": "9-1-167/168, S D ROAD SECUNDERABAD 500003",
+        "PAN NO": "AAUFG6106B",
+        "GST NO": "36AAUFG6106B1ZI",
+        "BILL TO": "GREAT SANDS CONSULTANCY PVT LTD, 70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru (Bangalore) Yrban, Karnataka, 560022",
+        "BILL TO GST NO": "29AAECG5355M1Z3",
+        "BILL TO PAN NO": "AAECG5355M",
+        "PLACE OF SUPPLY": "GREAT SANDS CONSULTANCY PVT LTD, 70, TUMKUR ROAD, YESHWANTHPUR, Bengaluru (Bangalore) Yrban, Karnataka, 560022",
+        "PLACE OF SUPPLY GST NO": "29AAECG5355M1Z3",
+        "PLACE OF SUPPLY PAN NO": "AAECG5355M",
+        "Invoice No": "010/2025-26",
+        "Invoice Date": "09/02/2026",
+        "Rupees": "Fourty One Thousand Six Hundred and Sixty Six Only",
+        "HSN/ SAC": "998599 (Other Supply services)",
+        "Tax Payable on Reverse Charges": "No",
+        "Payment will be made by": "Cheque / DD/NEFT, In favour of \"Goodminton Hospitality LLP\", playable at Hyderabad",
+        "Beneficiary Name": "Goodminton Hospitality LLP",
+        "Account Number": "048863400003002",
+        "Bank Name": "YES BANK",
+        "Bank Branch": "JUBILEE HILLS, HYDERABAD",
+        "IFSC Code": "YESB0000488"
+      },
+      "tables": [
+        [
+          [
+            "Service Description",
+            "Amount"
+          ],
+          [
+            "Reimbersetment of Market development Services for the month of JAN 2026",
+            "35310.0"
+          ],
+          [
+            "IGST @18%",
+            "6356.0"
+          ],
+          [
+            "Grand total",
+            "41666.0"
+          ]
+        ]
+      ]
+    }
+  },
+  {
     "id": "autogex_gmail_19ee4f34979c9e93_11.pdf",
     "messageId": "19ee4f34979c9e93",
     "subject": "Fwd: Pdf format invoices",
@@ -2370,20 +2433,6 @@ export const emails = [
         ]
       ]
     }
-  },
-  {
-    "id": "autogex_gmail_19ee3e4198339292_1000170798.jpg",
-    "messageId": "19ee3e4198339292",
-    "subject": "Fwd: Image format invoice",
-    "fromEmail": "Manav goyal <invoicesocr1p@gmail.com>",
-    "fileName": "1000170798.jpg",
-    "s3Link": "https://pharmacyone-files.s3.ap-south-1.amazonaws.com/autogex_email/19ee3e4198339292/1000170798.jpg",
-    "status": "ocr_failed",
-    "createdOn": 1781939836,
-    "fileType": "image",
-    "received": "20 Jun 2026 · 12:47 PM",
-    "ocrType": "gemini",
-    "ocrModel": "gemini-2.5-flash"
   },
   {
     "id": "autogex_gmail_19ee3e4198339292_1000170801.jpg",
